@@ -1,0 +1,30 @@
+[
+{
+    "nome":"Pão de fermento natura",
+    "data": 2025,
+    "chamada":"Como fazer pãoes de fermentação natural",
+    "descrição": "Receitas fáceis para qualquer gatinho fazer",
+    "link": "https://panelinha.com.br/receita/pao-integral-de-fermentacao-natural"
+},
+{
+    "nome":"Croissant",
+    "data": 2025,
+    "chamada":"Como fazer Croissant de diferentes sabores",
+    "descrição": "Receitas fáceis para qualquer gatinho fazer",
+    "link": "https://moinhoglobo.com.br/receitas/como-fazer-croissant-facil-e-rapido/"
+},
+{
+    "nome":"Cuffins",
+    "data": 2024,
+    "chamada":"O melhor bolo de cenoura com cobertura de chocolate",
+    "descrição": "Uma receita clássica e deliciosa que agrada a todos.",
+    "link": "https://www.tudogostoso.com.br/receita/23-bolo-de-cenoura.html"
+},
+{
+    "nome":"Pães de chocolate",
+    "data": 2024,
+    "chamada":"Como fazer o brigadeiro perfeito",
+    "descrição": "O doce mais amado do Brasil, cremoso e fácil de fazer.",
+    "link": "https://www.tudogostoso.com.br/receita/195-brigadeiro.html"
+}
+]
